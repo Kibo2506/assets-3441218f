@@ -1,1 +1,1 @@
-{"run":"51738090988","url":"","port":"8080","health":"","restarts":0,"up":24,"ts":1798179408,"status":"running","err":"","next":"","next_ts":0}
+{"run":"51738090988","url":"https://branches-application-shadow-llp.trycloudflare.com","port":"8080","health":"ok-200","restarts":0,"up":39,"ts":1798179423,"status":"running","err":"","next":"","next_ts":0}
