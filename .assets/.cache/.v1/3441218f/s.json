@@ -1,1 +1,1 @@
-{"run":"51738090988","url":"https://branches-application-shadow-llp.trycloudflare.com","port":"8080","health":"ok-200","restarts":0,"up":2472,"ts":1798181856,"status":"running","err":"","next":"","next_ts":0}
+{"run":"51738090988","url":"https://branches-application-shadow-llp.trycloudflare.com","port":"8080","health":"ok-200","restarts":0,"up":2775,"ts":1798182159,"status":"running","err":"ValueError: Peer id invalid: -1004477855734","next":"","next_ts":0}
